@@ -1,0 +1,129 @@
+*{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #ccd5ae;
+}
+
+.navbar-1{
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    height: 100px;
+    background-color: #ccd5ae;
+}
+
+.logo-cinema{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.lista-cinema{
+    display: flex;
+    list-style-type: none;
+}
+
+.lista-cinema li{
+    margin: 15px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.bottone{
+    background-color: #ccd5ae;
+}
+
+.header-1{
+    margin-top: 100px;
+    width: 100%;
+    background-image: url(https://www.lombardianotizie.online/wp-content/uploads/2023/07/cinema-scuole.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1{
+    font-size: 100px;
+    color: #ccd5ae;
+}
+
+.titolo-2{
+    margin-top: 50px;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+}
+
+.film{
+    background-color: #d4a373;
+    color: black;
+    margin-bottom: 100px;
+}
+
+.film-1{
+    border: 2px solid black;
+}
+
+.form-1{
+    margin-top: 20px;
+    background-color: #d4a373;
+    width: 100%;
+    height: 25vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.invia{
+    margin: 20px;
+}
+
+.footer-1{
+    background-color: #d4a373;
+    height: 30vh;
+    width: 100%;
+    margin-top: 100px;
+}
+
+.footer-article{
+    border: 2px solid black;
+    height: 100%;
+    background-color: #d4a373;
+}
+
+a{
+    text-decoration: none;
+}
+
+a li{
+    list-style-type: none;
+}
+
+li{
+    list-style-type: none;
+    color: black;
+}
+
+p{
+    color: black;
+}
+
+
+@media screen and (max-width:600px){
+    .logo-cinema{
+        display: none;
+    }
+
+    .bottone{
+        display: none;
+    }
+    
+}
